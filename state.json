@@ -4,7 +4,7 @@
     "0xd6e56265890b76413d1d527eb9b75e334c0c5b42": {
       "HYPE": {
         "side": "Long",
-        "notional": 10711792.93232
+        "notional": 11241086.06104
       }
     },
     "0x7fba7e745bd97f828c824589680749b55a8c04ab": {},
@@ -14,124 +14,124 @@
     "0x218a65e21eddeece7a9df38c6bbdd89f692b7da2": {
       "BTC": {
         "side": "Short",
-        "notional": 41481267.876805
+        "notional": 40765502.5065
       },
       "ETH": {
         "side": "Short",
-        "notional": 7969.17875
+        "notional": 7707.92945
       }
     },
     "0x32008fcb6bbd16532afc83ca8b6c920dde22c407": {},
     "0xcf5343ba750a6e30afbb1dadda08bc78f8c8ee11": {
       "BTC": {
         "side": "Short",
-        "notional": 47713.3
+        "notional": 46890.0
       },
       "ETH": {
         "side": "Short",
-        "notional": 10086378.36175
+        "notional": 9755722.04581
       },
       "HYPE": {
         "side": "Short",
-        "notional": 122642.648
+        "notional": 115458.242
       }
     },
     "0x3440f23a87f1950e7a88cd248fd270e92d1132c5": {
       "BTC": {
         "side": "Short",
-        "notional": 4683223.574486
+        "notional": 4633825.0059
       },
       "ETH": {
         "side": "Short",
-        "notional": 1953379.359
+        "notional": 2004442.21406
       },
       "HYPE": {
         "side": "Long",
-        "notional": 1234573.41208
+        "notional": 455611.85382
       }
     },
     "0xa312114b5795dff9b8db50474dd57701aa78ad1e": {
       "HYPE": {
         "side": "Short",
-        "notional": 8070.8556
+        "notional": 7594.9077
       }
     },
     "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05": {
       "BTC": {
         "side": "Long",
-        "notional": 5666526.457467
+        "notional": 5097674.4713
       },
       "ETH": {
         "side": "Long",
-        "notional": 7927588.54675
+        "notional": 7665563.69765
       },
       "HYPE": {
         "side": "Short",
-        "notional": 1938893.75856
+        "notional": 1824554.90052
       }
     },
     "0xad227f63d34e7251c1d0ab65e64eeea07aee4e44": {
       "BTC": {
         "side": "Long",
-        "notional": 1431399.0
+        "notional": 1406100.0
       },
       "ETH": {
         "side": "Long",
-        "notional": 518875.0
+        "notional": 501725.0
       },
       "HYPE": {
         "side": "Short",
-        "notional": 613520.0
+        "notional": 577340.0
       }
     },
     "0x6859da14835424957a1e6b397d8026b1d9ff7e1e": {
       "BTC": {
         "side": "Short",
-        "notional": 12561897.982375
+        "notional": 12326940.2986
       },
       "ETH": {
         "side": "Short",
-        "notional": 1947890.99575
+        "notional": 1877343.28035
       },
       "HYPE": {
         "side": "Short",
-        "notional": 968581.20256
+        "notional": 892017.43498
       }
     },
     "0xac487c027ffe32021bbba77e30786f8c8f353201": {
       "BTC": {
         "side": "Long",
-        "notional": 3237637.978997
+        "notional": 3180414.9383
       },
       "ETH": {
         "side": "Long",
-        "notional": 575977.19375
+        "notional": 556939.83625
       },
       "HYPE": {
         "side": "Short",
-        "notional": 2760840.0
+        "notional": 2598030.0
       }
     },
     "0x66f889094739dbb7d20aa60f645acd88feba75a9": {
       "ETH": {
         "side": "Short",
-        "notional": 741250.0
+        "notional": 860100.0
       }
     },
     "0x6daec5ff434924e0839358e710e6ae5f158590de": {
       "BTC": {
         "side": "Short",
-        "notional": 1335192.287545
+        "notional": 1311593.6755
       },
       "ETH": {
         "side": "Short",
-        "notional": 1020957.1295
+        "notional": 987212.1721
       }
     },
     "0xd21d931890d27b6e7e2e668f27931e17698e90f1": {
       "HYPE": {
         "side": "Long",
-        "notional": 2579973.07696
+        "notional": 2427829.01332
       }
     }
   },
@@ -247,5 +247,5 @@
     "217af9ede192a4bc04cb78e3e7c10966454b7212",
     "7a40933927ab1c6457d4bbf3ff6dc04a0c342b88"
   ],
-  "last_digest": "2026-12-07T11:26:19.938381+00:00"
+  "last_digest": "2026-12-08T00:45:09.214983+00:00"
 }
