@@ -3,13 +3,13 @@
     "0x0ddf9bae2af4b874b96d287a5ad42eb47138a902": {
       "BTC": {
         "side": "Short",
-        "notional": 23437000.0
+        "notional": 23173500.0
       }
     },
     "0xd6e56265890b76413d1d527eb9b75e334c0c5b42": {
       "HYPE": {
         "side": "Long",
-        "notional": 5183203.81273
+        "notional": 5000753.90649
       }
     },
     "0x7fba7e745bd97f828c824589680749b55a8c04ab": {},
@@ -19,115 +19,115 @@
     "0x218a65e21eddeece7a9df38c6bbdd89f692b7da2": {
       "BTC": {
         "side": "Short",
-        "notional": 51928647.47772
+        "notional": 51344818.54866
       },
       "ETH": {
         "side": "Short",
-        "notional": 8356.7523
+        "notional": 8263.75615
       }
     },
     "0x32008fcb6bbd16532afc83ca8b6c920dde22c407": {},
     "0xcf5343ba750a6e30afbb1dadda08bc78f8c8ee11": {
       "BTC": {
         "side": "Short",
-        "notional": 46874.0
+        "notional": 46347.0
       },
       "ETH": {
         "side": "Short",
-        "notional": 10576919.93334
+        "notional": 10459217.17067
       },
       "HYPE": {
         "side": "Short",
-        "notional": 133735.099
+        "notional": 133487.223
       }
     },
     "0x3440f23a87f1950e7a88cd248fd270e92d1132c5": {
       "BTC": {
         "side": "Short",
-        "notional": 5366724.25744
+        "notional": 5306386.67832
       },
       "ETH": {
         "side": "Short",
-        "notional": 2446169.47386
+        "notional": 2418947.85293
       },
       "HYPE": {
         "side": "Long",
-        "notional": 1145752.54709
+        "notional": 1143628.91193
       }
     },
     "0xa312114b5795dff9b8db50474dd57701aa78ad1e": {
       "HYPE": {
         "side": "Short",
-        "notional": 8800.82655
+        "notional": 8784.51435
       }
     },
     "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05": {
       "BTC": {
         "side": "Long",
-        "notional": 703110.0
+        "notional": 695205.0
       },
       "ETH": {
         "side": "Long",
-        "notional": 8313139.39614
+        "notional": 8220628.58207
       },
       "HYPE": {
         "side": "Short",
-        "notional": 2114257.58478
+        "notional": 2110338.84006
       }
     },
     "0xad227f63d34e7251c1d0ab65e64eeea07aee4e44": {
       "BTC": {
         "side": "Long",
-        "notional": 1171850.0
+        "notional": 1158675.0
       },
       "ETH": {
         "side": "Long",
-        "notional": 388650.0
+        "notional": 384325.0
       },
       "HYPE": {
         "side": "Short",
-        "notional": 669010.0
+        "notional": 667770.0
       }
     },
     "0x6859da14835424957a1e6b397d8026b1d9ff7e1e": {
       "BTC": {
         "side": "Short",
-        "notional": 14070846.84678
+        "notional": 13912517.54214
       },
       "ETH": {
         "side": "Short",
-        "notional": 3680283.55368
+        "notional": 3639190.02784
       },
       "HYPE": {
         "side": "Short",
-        "notional": 396526.91007
+        "notional": 395791.95339
       }
     },
     "0xac487c027ffe32021bbba77e30786f8c8f353201": {
       "BTC": {
         "side": "Long",
-        "notional": 3180686.36266
+        "notional": 3144994.05932
       },
       "ETH": {
         "side": "Long",
-        "notional": 603989.3055
+        "notional": 597275.7231
       },
       "HYPE": {
         "side": "Short",
-        "notional": 3010545.0
+        "notional": 3004965.0
       }
     },
     "0x66f889094739dbb7d20aa60f645acd88feba75a9": {
       "BTC": {
         "side": "Long",
-        "notional": 585925.0
+        "notional": 579350.0
       }
     },
     "0x6daec5ff434924e0839358e710e6ae5f158590de": {},
     "0xd21d931890d27b6e7e2e668f27931e17698e90f1": {
       "HYPE": {
         "side": "Long",
-        "notional": 2675949.559158
+        "notional": 2671145.44146
       }
     }
   },
@@ -245,5 +245,5 @@
     "845d341642bbb2f15df46c3f219fcd59cbf96058",
     "145f92204cc538e7491e50d8954778d7f8220764"
   ],
-  "last_digest": "2026-12-20T19:59:20.686621+00:00"
+  "last_digest": "2026-12-20T23:27:11.051907+00:00"
 }
