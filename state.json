@@ -4,7 +4,7 @@
     "0xd6e56265890b76413d1d527eb9b75e334c0c5b42": {
       "HYPE": {
         "side": "Long",
-        "notional": 4418404.47152
+        "notional": 4628612.18279
       }
     },
     "0x7fba7e745bd97f828c824589680749b55a8c04ab": {},
@@ -14,115 +14,119 @@
     "0x218a65e21eddeece7a9df38c6bbdd89f692b7da2": {
       "BTC": {
         "side": "Short",
-        "notional": 52295340.7899
+        "notional": 51897628.10388
       },
       "ETH": {
         "side": "Short",
-        "notional": 8294.3965
+        "notional": 8203.013
       }
     },
     "0x32008fcb6bbd16532afc83ca8b6c920dde22c407": {},
     "0xcf5343ba750a6e30afbb1dadda08bc78f8c8ee11": {
       "BTC": {
         "side": "Short",
-        "notional": 47205.0
+        "notional": 46847.0
       },
       "ETH": {
         "side": "Short",
-        "notional": 10497997.8497
+        "notional": 10382336.1754
       },
       "HYPE": {
         "side": "Short",
-        "notional": 138666.632
+        "notional": 136253.839
       }
     },
     "0x3440f23a87f1950e7a88cd248fd270e92d1132c5": {
       "BTC": {
         "side": "Short",
-        "notional": 5695611.32475
+        "notional": 5652416.13665
       },
       "ETH": {
         "side": "Short",
-        "notional": 2435340.5079
+        "notional": 2408509.1478
       },
       "HYPE": {
         "side": "Long",
-        "notional": 1262820.1612
+        "notional": 1240847.14865
       }
     },
     "0xa312114b5795dff9b8db50474dd57701aa78ad1e": {},
     "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05": {
       "BTC": {
         "side": "Short",
-        "notional": 7124559.07806
+        "notional": 6366474.03863
       },
       "ETH": {
         "side": "Long",
-        "notional": 8251109.0237
+        "notional": 8160202.4434
       },
       "HYPE": {
         "side": "Short",
-        "notional": 2192205.84165
+        "notional": 2154077.08758
       }
     },
     "0xad227f63d34e7251c1d0ab65e64eeea07aee4e44": {
       "BTC": {
         "side": "Long",
-        "notional": 472140.0
+        "notional": 702705.0
       },
       "ETH": {
         "side": "Long",
-        "notional": 192875.0
+        "notional": 228900.0
       },
       "HYPE": {
         "side": "Short",
-        "notional": 693675.0
+        "notional": 681610.0
       }
     },
     "0x6859da14835424957a1e6b397d8026b1d9ff7e1e": {
       "BTC": {
         "side": "Short",
-        "notional": 14166463.43916
+        "notional": 14056345.84518
       },
       "ETH": {
         "side": "Short",
-        "notional": 3653945.5884
+        "notional": 3613688.2488
       },
       "HYPE": {
         "side": "Short",
-        "notional": 411330.545775
+        "notional": 404176.32653
       }
     },
     "0xac487c027ffe32021bbba77e30786f8c8f353201": {
       "BTC": {
         "side": "Long",
-        "notional": 3203757.43326
+        "notional": 3178854.24823
       },
       "ETH": {
         "side": "Long",
-        "notional": 599482.5025
+        "notional": 592877.705
       },
       "HYPE": {
         "side": "Short",
-        "notional": 3121537.5
+        "notional": 3067245.0
       }
     },
     "0x66f889094739dbb7d20aa60f645acd88feba75a9": {
       "BTC": {
         "side": "Long",
-        "notional": 590175.0
+        "notional": 585587.5
       }
     },
     "0x6daec5ff434924e0839358e710e6ae5f158590de": {
       "BTC": {
         "side": "Long",
-        "notional": 47214.0
+        "notional": 46847.0
+      },
+      "ETH": {
+        "side": "Long",
+        "notional": 76300.0
       }
     },
     "0xd21d931890d27b6e7e2e668f27931e17698e90f1": {
       "HYPE": {
         "side": "Long",
-        "notional": 2566665.48015
+        "notional": 2522023.79778
       }
     }
   },
@@ -248,5 +252,5 @@
     "ec88d00ca1f3989c448b9cde4900dd8735131020",
     "c205929251f1fb0c493481aed234cceb32eb27a1"
   ],
-  "last_digest": "2027-01-02T00:06:23.685259+00:00"
+  "last_digest": "2027-01-02T06:02:38.211214+00:00"
 }
